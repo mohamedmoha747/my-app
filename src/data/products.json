@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Smart Watch Pro",
+    "price": 2999,
+    "category": "Wearables",
+    "image": "https://via.placeholder.com/300x300?text=Smart+Watch",
+    "description": "Stylish smart watch with heart-rate monitor and 7 days battery.",
+    "rating": 4.3
+  },
+  {
+    "id": 2,
+    "name": "Wireless Earbuds X",
+    "price": 1499,
+    "category": "Audio",
+    "image": "https://via.placeholder.com/300x300?text=Earbuds",
+    "description": "True wireless earbuds with active noise cancellation.",
+    "rating": 4.1
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 2499,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/300x300?text=Shoes",
+    "description": "Lightweight running shoes for daily training.",
+    "rating": 4.6
+  },
+  {
+    "id": 4,
+    "name": "Classic Backpack",
+    "price": 899,
+    "category": "Bags",
+    "image": "https://via.placeholder.com/300x300?text=Backpack",
+    "description": "Durable backpack with laptop pocket (15.6 inch).",
+    "rating": 4.0
+  },
+  {
+    "id": 5,
+    "name": "Smartphone Mini",
+    "price": 8999,
+    "category": "Mobiles",
+    "image": "https://via.placeholder.com/300x300?text=Phone",
+    "description": "Compact smartphone with powerful camera and battery.",
+    "rating": 4.2
+  },
+  {
+    "id": 6,
+    "name": "Formal Shoes",
+    "price": 1999,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/300x300?text=Formal+Shoes",
+    "description": "Elegant formal shoes for office and parties.",
+    "rating": 3.9
+  }
+]
